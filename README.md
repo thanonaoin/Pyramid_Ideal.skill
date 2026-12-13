@@ -1,2 +1,2 @@
 # Pyramid_Ideal.skill
-Pyramid ideal has to make a greatest of question and knowledge.  
+Pyramid: a two-sided Claude skill where a questioner climbs difficulty level by level, an answerer must show its reasoning and honest confidence, and a summit role explains any real dead end in plain language. Use when asked to "pyramid", "stress test AI", or to find where a topic breaks. Not for simple factual questions or dangerous-information requests, since it uses several times the usual tokens.
